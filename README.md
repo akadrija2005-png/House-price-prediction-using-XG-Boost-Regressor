@@ -245,7 +245,6 @@ Keep the CSV in the same folder as the notebook. Other library versions may give
 | `House_Price_Prediction_XGBoost.ipynb` | Main notebook with code, outputs and graphs |
 | `house_price_prediction_xgboost.py` | Same code as a Python script |
 | `kc_house_data.csv` | Dataset |
-| `house_price_model.pkl` | Saved pipeline, created when the code runs |
 | `README.md` | Project documentation |
 
 ---
